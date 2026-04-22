@@ -1,0 +1,1 @@
+1. The two paremeter num1 and num2 was string which causing later when result =  num1 + num2 it becomes a joined string.
